@@ -1,0 +1,224 @@
+# Every data source the ledger uses. Nothing is downloaded from anywhere that is not listed here.
+# "access" says what you need to fetch it: open, contact (BLS wants a contact address in the
+# User-Agent), or key (a free API key you request yourself).
+# "kind" says how the source is used:
+#   vintage   - a dated release we compare against later numbers
+#   truth     - a later number treated as what turned out to be true
+#   forecast  - a projection made in the past
+#   live      - only the current release is online, so we save a snapshot on a schedule
+
+[[source]]
+id = "census_pep_2011"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2011"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2011/counties/totals/co-est2011-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2012"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2012"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2012/counties/totals/co-est2012-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2013"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2013"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2013/counties/totals/co-est2013-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2014"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2014"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2014/counties/totals/co-est2014-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2015"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2015 (counties, 2010-2015)"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2015/counties/totals/co-est2015-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2016"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2016"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2016/counties/totals/co-est2016-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2017"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2017"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2017/counties/totals/co-est2017-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2018"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2018"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2018/counties/totals/co-est2018-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2019"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2019"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2019/counties/totals/co-est2019-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2020"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2020"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2021"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2021"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2021/counties/totals/co-est2021-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2022"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2022"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2022/counties/totals/co-est2022-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2023"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2023"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/counties/totals/co-est2023-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2024"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2024"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2025"
+measure = "population"
+kind = "vintage"
+label = "Census population estimates, Vintage 2025"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv"
+access = "open"
+
+[[source]]
+id = "census_pep_2000_2010_final"
+measure = "population"
+kind = "truth"
+label = "Census intercensal county estimates 2000-2010 (final series, for the 2010 comparison)"
+url = "https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/county/co-est00int-tot.csv"
+access = "open"
+
+[[source]]
+id = "census_intercensal_2010_2020_ca"
+measure = "population"
+kind = "truth"
+label = "Census final 2010-2020 intercensal county estimates for California (July 1 of each year, tied to the 2020 Census)"
+url = "https://www2.census.gov/programs-surveys/popest/tables/2010-2020/intercensal/county/co-est2020int-pop-06.xlsx"
+access = "open"
+notes = "Checked: responds with 200. This is the later, corrected number for each July 1 in the 2010s, so first-published estimates are compared with it."
+
+[[source]]
+id = "census_2020_pl"
+measure = "population"
+kind = "truth"
+label = "2020 Census redistricting file for California (the April 1, 2020 count, field P0010001)"
+url = "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/California/ca2020.pl.zip"
+access = "open"
+notes = "Open download, no key. The geographic header file maps records to counties."
+
+[[source]]
+id = "dof_p1_2016_baseline"
+measure = "population"
+kind = "forecast"
+label = "California Department of Finance P-1 county projections, 2016 baseline (2010-2060), saved copy"
+url = "https://web.archive.org/web/20190902034213id_/http://www.dof.ca.gov:80/Forecasting/Demographics/projections/documents/P1_County_1yr_interim.xlsx"
+access = "open"
+notes = "Internet Archive copy of the state file. The state page now lists only newer baselines. Use the id_ form of the address so the file comes back unchanged."
+
+[[source]]
+id = "dof_p3_2016_baseline"
+measure = "population"
+kind = "forecast"
+label = "California Department of Finance P-3 complete projections file, 2016 baseline, saved copy"
+url = "https://web.archive.org/web/20190729225125id_/http://www.dof.ca.gov/Forecasting/Demographics/Projections/P3_Complete.zip"
+access = "open"
+
+[[source]]
+id = "bls_laus_county_monthly"
+measure = "unemployment"
+kind = "live"
+label = "BLS Local Area Unemployment Statistics, county monthly data (current release only)"
+url = "https://download.bls.gov/pub/time.series/la/la.data.64.County"
+access = "contact"
+notes = "BLS refuses requests that do not carry a real contact address in the User-Agent. Set BLS_CONTACT_EMAIL."
+
+[[source]]
+id = "bls_laus_county_annual"
+measure = "unemployment"
+kind = "live"
+label = "BLS LAUS county annual averages (one file per year)"
+url = "https://www.bls.gov/lau/laucnty{yy}.xlsx"
+access = "contact"
+
+[[source]]
+id = "alfred_county_unemployment"
+measure = "unemployment"
+kind = "vintage"
+label = "St. Louis Fed ALFRED, county unemployment rate, every saved version since 2017"
+url = "https://api.stlouisfed.org/fred/series/observations"
+access = "key"
+notes = "Series ids look like LAUCN06001000000003 (county 06001, rate). Ask for realtime_start=2017-08-30 and output_type=2 to get every version. Needs a free FRED_API_KEY."
+
+[[source]]
+id = "bls_qcew_api_area"
+measure = "jobs"
+kind = "live"
+label = "BLS QCEW open data API, one county and one quarter per file (current release only)"
+url = "https://data.bls.gov/cew/data/api/{year}/{qtr}/area/{fips}.csv"
+access = "open"
+notes = "Checked: returns 200 without a key. The file for a given quarter gets revised later, so we save each one."
+
+[[source]]
+id = "bls_qcew_revisions"
+measure = "jobs"
+kind = "truth"
+label = "BLS QCEW revisions tables (how much quarters changed after first release)"
+url = "https://www.bls.gov/cew/revisions/"
+access = "contact"
+notes = "Used to check our own revision numbers against BLS's."
+
+[[source]]
+id = "qcew_annual_pipeline"
+measure = "jobs"
+kind = "truth"
+label = "Annual QCEW files, handled by the existing public pipeline"
+url = "https://github.com/oseiakotokwarteng-R-Insights/managed-analytics-labor-market-pipeline"
+access = "open"
+notes = "Already collects, checks and loads annual QCEW data, California included. Reused, not rebuilt."

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "county-accuracy-ledger"
+version = "0.1.0"
+description = "A public record of how far official California county numbers (population, jobs, unemployment) were from what turned out to be true."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Osei Akoto Kwarteng" }]
+keywords = ["official statistics", "census", "bls", "revisions", "forecast accuracy"]
+dependencies = []
+
+[project.optional-dependencies]
+# Used once the comparison work starts (phase 1 onward).
+analysis = ["pandas>=2.2", "openpyxl>=3.1"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]

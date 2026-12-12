@@ -1,0 +1,17 @@
+# Big downloads can be fetched again. The receipts file records what each one was.
+data/raw/
+*.zip
+*.part
+
+# Python clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local environment and secrets. Never commit these.
+.venv/
+.env

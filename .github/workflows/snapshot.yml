@@ -1,0 +1,39 @@
+name: snapshot
+
+# Saves the current QCEW files for all 58 California counties, with receipts.
+# It only runs when you start it by hand. To start the saved record running on its own,
+# remove the "#" in front of the schedule lines below (and set BLS_CONTACT_EMAIL as a repository secret first).
+
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "QCEW year, for example 2026"
+        required: true
+      quarter:
+        description: "Quarter, 1 to 4"
+        required: true
+  # schedule:
+  #   - cron: "0 14 15 * *"   # the 15th of each month; the year and quarter would need to be worked out in a step
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: python -m ledger.snapshot qcew ${{ inputs.year }} ${{ inputs.quarter }}
+        env:
+          BLS_CONTACT_EMAIL: ${{ secrets.BLS_CONTACT_EMAIL }}
+      - name: Save the new files to the repository
+        run: |
+          git config user.name "snapshot-bot"
+          git config user.email "snapshot-bot@users.noreply.github.com"
+          git add data/archive
+          git commit -m "Save QCEW snapshot ${{ inputs.year }} Q${{ inputs.quarter }}" || echo "Nothing new to save"
+          git push
