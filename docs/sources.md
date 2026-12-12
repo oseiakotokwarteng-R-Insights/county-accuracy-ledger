@@ -1,6 +1,6 @@
 # Data sources
 
-Every source is listed in `config/sources.toml`, and the tests check that file. This page explains what each one is for. On 2026-12-11 I checked that each address below responds. I have not downloaded or read any of the data yet.
+Every source is listed in `config/sources.toml`, and the tests check that file. This page explains what each one is for. On 2026-12-11 I checked that each address below responds. I have downloaded and read only the files for the first population comparison: Census Vintages 2011 to 2020, the final 2010 to 2020 table for California, and the state's saved 2016 projection file. Their fingerprints are in `data/receipts/population.jsonl`.
 
 ## Population
 
@@ -37,4 +37,4 @@ BLS needs a real contact address in the request (`BLS_CONTACT_EMAIL`). ALFRED ne
 - The QCEW open data address responds without a key.
 - The BLS pages return 403 until a contact address is in the request, which is what BLS documents.
 - The Census API (`api.census.gov`) now asks for a key on the 2020 count query, so I use the open download file for the 2020 count instead.
-- The two California Department of Finance files exist in the Internet Archive. I confirmed one loads (about 32 KB) but have not read its numbers.
+- The two California Department of Finance files exist in the Internet Archive. I downloaded the county file (about 32 KB) and read it. It is the May 2019 release: 2010 to 2018 are the state's estimates, and 2019 onward are projections. The larger P-3 file has not been downloaded.

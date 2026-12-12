@@ -1,0 +1,5 @@
+size_group,counties,numbers_checked,typical_miss_pct,nine_in_ten_within_pct,worst_case_pct,average_direction_pct
+"under 50,000",15,135,0.87,6.14,22.77,-1.58
+"50,000 to 249,999",17,153,0.78,1.85,5.48,-0.35
+"250,000 to 999,999",17,153,0.28,0.77,1.64,-0.06
+"1,000,000 or more",9,81,0.47,1.31,2.79,0.16

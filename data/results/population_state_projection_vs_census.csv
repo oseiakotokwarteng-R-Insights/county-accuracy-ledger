@@ -1,0 +1,117 @@
+fips,county,size_group,comparison,projected,later,error_pct
+06001,Alameda,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",1679769,1683879,-0.244
+06001,Alameda,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",1696752,1682370,0.855
+06003,Alpine,"under 50,000","July 1, 2019 (vs final July 1, 2019)",1146,1198,-4.341
+06003,Alpine,"under 50,000","2020 (vs April 1, 2020 Census count)",1152,1202,-4.16
+06005,Amador,"under 50,000","July 1, 2019 (vs final July 1, 2019)",38270,40089,-4.537
+06005,Amador,"under 50,000","2020 (vs April 1, 2020 Census count)",38511,40473,-4.848
+06007,Butte,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",229029,216181,5.943
+06007,Butte,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",230282,211631,8.813
+06009,Calaveras,"under 50,000","July 1, 2019 (vs final July 1, 2019)",44742,45181,-0.972
+06009,Calaveras,"under 50,000","2020 (vs April 1, 2020 Census count)",44866,45282,-0.919
+06011,Colusa,"under 50,000","July 1, 2019 (vs final July 1, 2019)",22894,21735,5.332
+06011,Colusa,"under 50,000","2020 (vs April 1, 2020 Census count)",23048,21830,5.579
+06013,Contra Costa,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",1158702,1164443,-0.493
+06013,Contra Costa,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",1171305,1165946,0.46
+06015,Del Norte,"under 50,000","July 1, 2019 (vs final July 1, 2019)",27302,27691,-1.405
+06015,Del Norte,"under 50,000","2020 (vs April 1, 2020 Census count)",27327,27744,-1.503
+06017,El Dorado,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",190343,191309,-0.505
+06017,El Dorado,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",191581,191188,0.206
+06019,Fresno,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",1021394,1004925,1.639
+06019,Fresno,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",1032052,1008653,2.32
+06021,Glenn,"under 50,000","July 1, 2019 (vs final July 1, 2019)",29459,28977,1.663
+06021,Glenn,"under 50,000","2020 (vs April 1, 2020 Census count)",29585,28918,2.307
+06023,Humboldt,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",136131,136936,-0.588
+06023,Humboldt,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",136621,136455,0.122
+06025,Imperial,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",191457,179727,6.527
+06025,Imperial,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",193458,179707,7.652
+06027,Inyo,"under 50,000","July 1, 2019 (vs final July 1, 2019)",18541,18881,-1.801
+06027,Inyo,"under 50,000","2020 (vs April 1, 2020 Census count)",18550,19022,-2.481
+06029,Kern,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",917635,906160,1.266
+06029,Kern,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",928308,909226,2.099
+06031,Kings,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",155082,152437,1.735
+06031,Kings,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",156711,152490,2.768
+06033,Lake,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",65252,67829,-3.799
+06033,Lake,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",65361,68161,-4.108
+06035,Lassen,"under 50,000","July 1, 2019 (vs final July 1, 2019)",30560,33043,-7.514
+06035,Lassen,"under 50,000","2020 (vs April 1, 2020 Census count)",30561,32733,-6.636
+06037,Los Angeles,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",10324698,10053252,2.7
+06037,Los Angeles,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",10369367,10014010,3.549
+06039,Madera,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",160252,155469,3.076
+06039,Madera,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",162293,156256,3.864
+06041,Marin,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",262649,263129,-0.182
+06041,Marin,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",263085,262321,0.291
+06043,Mariposa,"under 50,000","July 1, 2019 (vs final July 1, 2019)",17927,17073,5.002
+06043,Mariposa,"under 50,000","2020 (vs April 1, 2020 Census count)",17947,17134,4.745
+06045,Mendocino,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",89399,91775,-2.589
+06045,Mendocino,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",89778,91587,-1.975
+06047,Merced,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",284273,279209,1.814
+06047,Merced,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",288021,281204,2.424
+06049,Modoc,"under 50,000","July 1, 2019 (vs final July 1, 2019)",9523,8778,8.487
+06049,Modoc,"under 50,000","2020 (vs April 1, 2020 Census count)",9541,8703,9.629
+06051,Mono,"under 50,000","July 1, 2019 (vs final July 1, 2019)",13962,13237,5.477
+06051,Mono,"under 50,000","2020 (vs April 1, 2020 Census count)",14046,13201,6.401
+06053,Monterey,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",447464,440023,1.691
+06053,Monterey,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",451001,439038,2.725
+06055,Napa,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",141105,139087,1.451
+06055,Napa,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",141701,138017,2.669
+06057,Nevada,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",99133,102016,-2.826
+06057,Nevada,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",99578,102235,-2.599
+06059,Orange,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",3236920,3185850,1.603
+06059,Orange,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",3257087,3186989,2.2
+06061,Placer,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",394114,401241,-1.776
+06061,Placer,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",399388,404733,-1.321
+06063,Plumas,"under 50,000","July 1, 2019 (vs final July 1, 2019)",19496,19793,-1.501
+06063,Plumas,"under 50,000","2020 (vs April 1, 2020 Census count)",19480,19792,-1.576
+06065,Riverside,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",2456153,2403591,2.187
+06065,Riverside,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",2493116,2418195,3.098
+06067,Sacramento,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",1553452,1576171,-1.441
+06067,Sacramento,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",1572195,1585057,-0.811
+06069,San Benito,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",61782,63173,-2.202
+06069,San Benito,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",62346,64208,-2.9
+06071,San Bernardino,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",2200426,2171521,1.331
+06071,San Bernardino,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",2223189,2181667,1.903
+06073,San Diego,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",3367373,3297378,2.123
+06073,San Diego,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",3390529,3298638,2.786
+06075,San Francisco,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",895318,881976,1.513
+06075,San Francisco,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",903294,873968,3.356
+06077,San Joaquin,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",769930,772845,-0.377
+06077,San Joaquin,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",780750,779240,0.194
+06079,San Luis Obispo,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",281037,282594,-0.551
+06079,San Luis Obispo,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",282744,282432,0.11
+06081,San Mateo,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",779896,768257,1.515
+06081,San Mateo,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",785650,764434,2.775
+06083,Santa Barbara,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",456514,448189,1.857
+06083,Santa Barbara,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",459787,448232,2.578
+06085,Santa Clara,"1,000,000 or more","July 1, 2019 (vs final July 1, 2019)",1976645,1943736,1.693
+06085,Santa Clara,"1,000,000 or more","2020 (vs April 1, 2020 Census count)",1996394,1936253,3.106
+06087,Santa Cruz,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",277038,272910,1.513
+06087,Santa Cruz,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",278997,270863,3.003
+06089,Shasta,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",178781,182308,-1.935
+06089,Shasta,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",179412,182157,-1.507
+06091,Sierra,"under 50,000","July 1, 2019 (vs final July 1, 2019)",3145,3237,-2.842
+06091,Sierra,"under 50,000","2020 (vs April 1, 2020 Census count)",3142,3234,-2.845
+06093,Siskiyou,"under 50,000","July 1, 2019 (vs final July 1, 2019)",44101,44307,-0.465
+06093,Siskiyou,"under 50,000","2020 (vs April 1, 2020 Census count)",44130,44077,0.12
+06095,Solano,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",444507,453060,-1.888
+06095,Solano,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",449432,453490,-0.895
+06097,Sonoma,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",504499,490579,2.837
+06097,Sonoma,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",508017,488866,3.917
+06099,Stanislaus,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",561141,552059,1.645
+06099,Stanislaus,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",567502,552876,2.645
+06101,Sutter,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",99543,99714,-0.171
+06101,Sutter,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",100345,99626,0.722
+06103,Tehama,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",64751,66230,-2.233
+06103,Tehama,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",64994,65826,-1.264
+06105,Trinity,"under 50,000","July 1, 2019 (vs final July 1, 2019)",13407,15908,-15.722
+06105,Trinity,"under 50,000","2020 (vs April 1, 2020 Census count)",13414,16113,-16.75
+06107,Tulare,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",481804,470229,2.462
+06107,Tulare,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",486677,473116,2.866
+06109,Tuolumne,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",52764,55327,-4.632
+06109,Tuolumne,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",52771,55623,-5.127
+06111,Ventura,"250,000 to 999,999","July 1, 2019 (vs final July 1, 2019)",859345,845277,1.664
+06111,Ventura,"250,000 to 999,999","2020 (vs April 1, 2020 Census count)",863528,843853,2.332
+06113,Yolo,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",224555,216678,3.635
+06113,Yolo,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",227595,216397,5.175
+06115,Yuba,"50,000 to 249,999","July 1, 2019 (vs final July 1, 2019)",78240,80188,-2.429
+06115,Yuba,"50,000 to 249,999","2020 (vs April 1, 2020 Census count)",79001,81573,-3.153

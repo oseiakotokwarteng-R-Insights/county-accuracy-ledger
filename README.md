@@ -14,9 +14,17 @@ Counties get grouped by size, so each one can carry a plain "trust range": how f
 
 ## Where it stands
 
-Nothing has been measured yet. What exists is the setup:
+One measure has a first look, and the other two have not been started.
 
-- A checked list of every data source I'll use: [docs/sources.md](docs/sources.md). I confirmed each address responds, but I haven't read the data yet.
+**First result (population, 2011 to 2019).** I compared the Census Bureau's first published population estimate for each of the 58 counties and each year with the final number for the same date. That's 522 comparisons. The typical miss was 0.5%, and about 88% landed within 2%. The biggest misses are in the smallest counties: Trinity County's 2019 estimate was 22.8% too low. This is a first look. I haven't yet separated out the pandemic for the state's forecast, added later years, or tested trust ranges on years left out.
+
+![First-published county population estimates against the final number, by county size](docs/first_result.png)
+
+The code is `src/ledger/population.py`, and the results are in `data/results/`. To redo it, run `python -m ledger.population_download`, then `python -m ledger.population`.
+
+What else exists:
+
+- A checked list of every data source I'll use: [docs/sources.md](docs/sources.md). I confirmed each address responds. I've read the Census files for 2011 to 2020, the final 2010 to 2020 table, and the state's saved 2016 projection file, and nothing else yet.
 - A downloader that identifies itself properly, retries, and writes a receipt with a SHA-256 fingerprint for every file.
 - A snapshot command that saves today's QCEW files for all 58 counties, so first releases can be compared with later ones.
 - Offline tests, and tests that run automatically on GitHub.
@@ -25,7 +33,9 @@ Nothing has been measured yet. What exists is the setup:
 
 ## What I don't know yet
 
-- What the comparisons will show. Big counties may turn out fine and the story may sit in the small ones.
+- What the unemployment and jobs comparisons will show.
+- Whether the pattern in the population result (the biggest misses in the smallest counties) holds up with more years and for the other two measures.
+- Where the Census Vintage 2010 county file is, so 2010 is not scored yet.
 - Whether earlier versions of the state's population forecasts can be recovered beyond one saved copy.
 - How far back first-published jobs and unemployment numbers can be rebuilt. The saved record for those starts when the snapshots start.
 

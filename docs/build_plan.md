@@ -20,7 +20,7 @@ The saved archive starts in week 3 and keeps running after week 13.
 - A checked list of data sources (`config/sources.toml`, `docs/sources.md`).
 - The downloader, which retries, identifies itself properly, and writes a receipt with a SHA-256 fingerprint for every file.
 - A snapshot command that saves the current QCEW files for all 58 counties.
-- Nothing has been measured. No comparison exists yet.
+- A first population comparison (Vintages 2011 to 2019 against the final numbers, 522 comparisons) is done as a head start on phase 1. Unemployment and jobs have not been started.
 
 ## Phase 1: population (weeks 1-2, 40 hours)
 
